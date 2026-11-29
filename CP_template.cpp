@@ -15,7 +15,7 @@
 #define debug(x) cerr << #x << " = " << x << endl;
 
 #define fastio ios_base::sync_with_stdio(false); cin.tie(nullptr); cout.tie(nullptr);
-#define imissher(chichidthws1tg) if (fopen(chichi".INP", "r")) {freopen(chichi".INP", "r", stdin); freopen(chichi".OUT", "w", stdout);}
+#define imissher(chichidthws1tg) if (fopen(chichidthws1tg".INP", "r")) {freopen(chichidthws1tg".INP", "r", stdin); freopen(chichidthws1tg".OUT", "w", stdout);}
 
 using namespace std;
 
