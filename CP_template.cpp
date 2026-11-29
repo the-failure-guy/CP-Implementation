@@ -50,4 +50,3 @@ int main(){
         (-.-)   Xin gửi đến người tôi thương, thầm thương thầm nhớ nay còn vấn vương
         />  \>  Híu hắt gió bên sông, đứng trông người xưa chưa lần hồi âm...
 */
-
